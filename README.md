@@ -37,11 +37,11 @@
 
 | Project | Description | Last Push |
 |---------|-------------|-----------|
-| **[speedtest-monitor](https://github.com/Greite/speedtest-monitor)** | Self-hosted internet speed monitor (Cloudflare speedtest) with alerts, OIDC auth, live dashboard. Bun + Next.js 16 + SQLite. | `2026-12-03` |
+| **[ha-ravelli-smart-wifi](https://github.com/Greite/ha-ravelli-smart-wifi)** | Home Assistant integration for the Ravelli Smart Wi-Fi module (unofficial) | `2026-12-04` |
+| **[speedtest-monitor](https://github.com/Greite/speedtest-monitor)** | Self-hosted internet speed monitor (Cloudflare speedtest) with alerts, OIDC auth, live dashboard. Bun + Next.js 16 + SQLite. | `2026-12-04` |
+| **[database-backup](https://github.com/Greite/database-backup)** | Lightweight Go-powered Docker container for scheduled PostgreSQL, MariaDB/MySQL and MongoDB backups - rotation, gpg/age encryption, native healthchecks | `2026-12-03` |
 | **[amarre](https://github.com/Greite/amarre)** | - | `2026-12-02` |
-| **[ha-ravelli-smart-wifi](https://github.com/Greite/ha-ravelli-smart-wifi)** | Home Assistant integration for the Ravelli Smart Wi-Fi module (unofficial) | `2026-12-01` |
 | **[unraid-templates](https://github.com/Greite/unraid-templates)** | Unraid Community Applications templates for GreiteTurtle's self-hosted Docker apps (speedtest-monitor, database-backup, ...) | `2026-11-26` |
-| **[database-backup](https://github.com/Greite/database-backup)** | Lightweight Go-powered Docker container for scheduled PostgreSQL, MariaDB/MySQL and MongoDB backups - rotation, gpg/age encryption, native healthchecks | `2026-11-26` |
 <!-- RECENT_ACTIVITY:END -->
 
 ---
@@ -61,8 +61,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-37.2%25-3178C6?style=flat-square" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Rust-19.4%25-DEA584?style=flat-square" alt="Rust" />
-  <img src="https://img.shields.io/badge/Python-16.9%25-3776AB?style=flat-square" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-19.3%25-DEA584?style=flat-square" alt="Rust" />
+  <img src="https://img.shields.io/badge/Python-17.1%25-3776AB?style=flat-square" alt="Python" />
   <img src="https://img.shields.io/badge/Go-16.1%25-00ADD8?style=flat-square" alt="Go" />
   <img src="https://img.shields.io/badge/PHP-4.1%25-777BB4?style=flat-square" alt="PHP" />
   <img src="https://img.shields.io/badge/CSS-2.9%25-1572B6?style=flat-square" alt="CSS" />
