@@ -37,10 +37,10 @@
 
 | Project | Description | Last Push |
 |---------|-------------|-----------|
-| **[amarre](https://github.com/Greite/amarre)** | Mount remote SSH/SFTP folders as local volumes on macOS and Windows. No sshfs or macFUSE to install. | `2026-12-09` |
-| **[speedtest-monitor](https://github.com/Greite/speedtest-monitor)** | Self-hosted internet speed monitor (Cloudflare speedtest) with alerts, OIDC auth, live dashboard. Bun + Next.js 16 + SQLite. | `2026-12-09` |
+| **[amarre](https://github.com/Greite/amarre)** | Mount remote SSH/SFTP folders as local volumes on macOS and Windows. No sshfs or macFUSE to install. | `2026-12-10` |
+| **[speedtest-monitor](https://github.com/Greite/speedtest-monitor)** | Self-hosted internet speed monitor (Cloudflare speedtest) with alerts, OIDC auth, live dashboard. Bun + Next.js 16 + SQLite. | `2026-12-10` |
+| **[database-backup](https://github.com/Greite/database-backup)** | Lightweight Go-powered Docker container for scheduled PostgreSQL, MariaDB/MySQL and MongoDB backups - rotation, gpg/age encryption, native healthchecks | `2026-12-10` |
 | **[ha-ravelli-smart-wifi](https://github.com/Greite/ha-ravelli-smart-wifi)** | Home Assistant integration for the Ravelli Smart Wi-Fi module (unofficial) | `2026-12-09` |
-| **[database-backup](https://github.com/Greite/database-backup)** | Lightweight Go-powered Docker container for scheduled PostgreSQL, MariaDB/MySQL and MongoDB backups - rotation, gpg/age encryption, native healthchecks | `2026-12-03` |
 | **[unraid-templates](https://github.com/Greite/unraid-templates)** | Unraid Community Applications templates for GreiteTurtle's self-hosted Docker apps (speedtest-monitor, database-backup, ...) | `2026-11-26` |
 <!-- RECENT_ACTIVITY:END -->
 
@@ -60,13 +60,13 @@
 ## 🔤 Languages
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-32.3%25-DEA584?style=flat-square" alt="Rust" />
-  <img src="https://img.shields.io/badge/TypeScript-31.1%25-3178C6?style=flat-square" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-14.4%25-3776AB?style=flat-square" alt="Python" />
-  <img src="https://img.shields.io/badge/Go-13.5%25-00ADD8?style=flat-square" alt="Go" />
-  <img src="https://img.shields.io/badge/PHP-3.4%25-777BB4?style=flat-square" alt="PHP" />
-  <img src="https://img.shields.io/badge/CSS-2.4%25-1572B6?style=flat-square" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-1.4%25-F7DF1E?style=flat-square" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Rust-34.4%25-DEA584?style=flat-square" alt="Rust" />
+  <img src="https://img.shields.io/badge/TypeScript-29.9%25-3178C6?style=flat-square" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-13.8%25-3776AB?style=flat-square" alt="Python" />
+  <img src="https://img.shields.io/badge/Go-13%25-00ADD8?style=flat-square" alt="Go" />
+  <img src="https://img.shields.io/badge/PHP-3.3%25-777BB4?style=flat-square" alt="PHP" />
+  <img src="https://img.shields.io/badge/CSS-2.3%25-1572B6?style=flat-square" alt="CSS" />
+  <img src="https://img.shields.io/badge/JavaScript-1.3%25-F7DF1E?style=flat-square" alt="JavaScript" />
 </p>
 <!-- LANGUAGES:END -->
 
