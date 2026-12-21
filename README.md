@@ -37,8 +37,8 @@
 
 | Project | Description | Last Push |
 |---------|-------------|-----------|
-| **[speedtest-monitor](https://github.com/Greite/speedtest-monitor)** | Self-hosted internet speed monitor (Cloudflare speedtest) with alerts, OIDC auth, live dashboard. Bun + Next.js 16 + SQLite. | `2026-12-19` |
-| **[amarre](https://github.com/Greite/amarre)** | Mount remote SSH/SFTP folders as local volumes on macOS and Windows. No sshfs or macFUSE to install. | `2026-12-18` |
+| **[speedtest-monitor](https://github.com/Greite/speedtest-monitor)** | Self-hosted internet speed monitor (Cloudflare speedtest) with alerts, OIDC auth, live dashboard. Bun + Next.js 16 + SQLite. | `2026-12-21` |
+| **[amarre](https://github.com/Greite/amarre)** | Mount remote SSH/SFTP folders as local volumes on macOS and Windows. No sshfs or macFUSE to install. | `2026-12-20` |
 | **[ha-ravelli-smart-wifi](https://github.com/Greite/ha-ravelli-smart-wifi)** | Home Assistant integration for the Ravelli Smart Wi-Fi module (unofficial) | `2026-12-16` |
 | **[unraid-traefik-rolling-update](https://github.com/Greite/unraid-traefik-rolling-update)** | Zero-downtime updates for Docker containers behind Traefik on Unraid | `2026-12-16` |
 | **[unraid-btop](https://github.com/Greite/unraid-btop)** | Unraid plugin for btop - the terminal resource monitor, plus a native Unraid dashboard tile. Auto-updated via CI. | `2026-12-16` |
@@ -61,7 +61,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-34.2%25-DEA584?style=flat-square" alt="Rust" />
-  <img src="https://img.shields.io/badge/TypeScript-29.6%25-3178C6?style=flat-square" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/TypeScript-29.7%25-3178C6?style=flat-square" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Python-13.7%25-3776AB?style=flat-square" alt="Python" />
   <img src="https://img.shields.io/badge/Go-12.8%25-00ADD8?style=flat-square" alt="Go" />
   <img src="https://img.shields.io/badge/PHP-3.2%25-777BB4?style=flat-square" alt="PHP" />
