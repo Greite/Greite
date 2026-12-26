@@ -37,9 +37,9 @@
 
 | Project | Description | Last Push |
 |---------|-------------|-----------|
+| **[amarre](https://github.com/Greite/amarre)** | Mount remote SSH/SFTP folders as local volumes on macOS and Windows. No sshfs or macFUSE to install. | `2026-12-25` |
 | **[database-backup](https://github.com/Greite/database-backup)** | Lightweight Go-powered Docker container for scheduled PostgreSQL, MariaDB/MySQL and MongoDB backups - rotation, gpg/age encryption, native healthchecks | `2026-12-24` |
 | **[speedtest-monitor](https://github.com/Greite/speedtest-monitor)** | Self-hosted internet speed monitor (Cloudflare speedtest) with alerts, OIDC auth, live dashboard. Bun + Next.js 16 + SQLite. | `2026-12-21` |
-| **[amarre](https://github.com/Greite/amarre)** | Mount remote SSH/SFTP folders as local volumes on macOS and Windows. No sshfs or macFUSE to install. | `2026-12-20` |
 | **[ha-ravelli-smart-wifi](https://github.com/Greite/ha-ravelli-smart-wifi)** | Home Assistant integration for the Ravelli Smart Wi-Fi module (unofficial) | `2026-12-16` |
 | **[unraid-traefik-rolling-update](https://github.com/Greite/unraid-traefik-rolling-update)** | Zero-downtime updates for Docker containers behind Traefik on Unraid | `2026-12-16` |
 <!-- RECENT_ACTIVITY:END -->
